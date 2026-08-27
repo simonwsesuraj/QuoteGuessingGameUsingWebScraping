@@ -110,6 +110,9 @@ This project helps practice:
 * Pagination
 * Working with web requests
 
+## ScreenShot
+![Quote Guessing Game](https://github.com/simonwsesuraj/QuoteGuessingGameUsingWebScraping/blob/4a9f6392f52cb37a41243c94db58e880e4be6ed8/images/image.png)
+
 ## Disclaimer
 
 This project is created for **educational and practice purposes** to learn Python web scraping and basic game development.
